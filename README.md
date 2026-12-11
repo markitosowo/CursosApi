@@ -161,9 +161,4 @@ Abre `http://localhost:5500` (o usa Live Server de VS Code en el puerto 5500).
 
 ## Capturas
 
-En `capturas/` están las evidencias:
-
-- Códigos 200, 201, 400, 404 (y 401/409) por entidad desde Postman.
-- Headers CORS en Postman (origen permitido vs no permitido y preflight `OPTIONS`).
-- Frontend antes (bloqueado por CORS) y después (respuesta correcta).
-- Consumo de la API externa (`/api/cursos/{id}/precio?moneda=USD`).
+En `capturas/` están las evidencias
